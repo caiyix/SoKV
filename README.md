@@ -1,7 +1,9 @@
-# HashKV
+# SoKV
 
-Enabling Efficient Updates in Key-value Storage via Hashing
+Scan Performance Optimization for KV Separation with Adaptive Dynamic
+Grouping and GC-based LSM-tree Management
 
+Tips: SoKV is built upon HashKV, so its setup process is identical to that of HashKV. The detailed setup steps for HashKV are as follows.
 
 ## Overview
 
